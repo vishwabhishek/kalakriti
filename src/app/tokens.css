@@ -1,0 +1,55 @@
+:root {
+  /* Kalakriti Talks Royal Studio Palette (sampled from brand mockups) */
+  --c-blue-950: #01226b;
+  --c-blue-900: #013ba9;
+  --c-blue-800: #0234a2;
+  --c-blue-700: #0044c4;
+  --c-blue-600: #0158e5;
+  --c-cyan-500: #46a8ff;
+
+  --c-bg: #ffffff;
+  --c-tint: #eef4ff;
+  --c-card: #f3f7fd;
+  --c-fg: #132144;
+  --c-muted: #4b5d80;
+  --c-accent: #0044c4;
+  --c-focus: #0e76ff;
+  --c-line-dark: rgba(0, 68, 196, 0.14);
+  --c-line-light: rgba(255, 255, 255, 0.24);
+  --c-curtain: #012b87;
+
+  /* Typography */
+  --f-display: var(--font-display), system-ui, -apple-system, sans-serif;
+  --f-body: var(--font-display), system-ui, -apple-system, sans-serif;
+  --f-mono: var(--font-mono), ui-monospace, monospace;
+
+  /* Fluid Type Scale */
+  --t-mega: clamp(2.85rem, 1.45rem + 5.2vw, 5.25rem);
+  --t-coming: clamp(3.15rem, 1.8rem + 5.8vw, 5.8rem);
+  --t-xl: clamp(2.1rem, 1.4rem + 2.4vw, 3.3rem);
+  --t-l: clamp(1.5rem, 1.15rem + 1.25vw, 2.25rem);
+  --t-m: clamp(1.1rem, 1rem + 0.4vw, 1.3rem);
+  --t-body: clamp(0.975rem, 0.94rem + 0.16vw, 1.0625rem);
+  --t-s: 0.875rem;
+  --t-xs: 0.75rem;
+
+  /* Spacing & Layout */
+  --container: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --u: clamp(0.5rem, 0.35rem + 0.5vw, 1rem);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  /* Z-Layers */
+  --z-gl: 0;
+  --z-content: 1;
+  --z-header: 50;
+  --z-player: 65;
+  --z-cursor: 80;
+  --z-curtain: 90;
+  --z-loader: 100;
+}
