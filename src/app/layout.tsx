@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
 import { Motion } from '@/components/Motion';
@@ -9,6 +9,11 @@ import { display, mono } from './fonts';
 import './tokens.css';
 import '@/engine/engine.css';
 import './globals.css';
+
+export const viewport: Viewport = {
+  colorScheme: 'only light',
+  themeColor: '#0038af',
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

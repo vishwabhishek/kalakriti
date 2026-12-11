@@ -154,7 +154,7 @@ html.is-scrolled .site-header {
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(165deg, #013fb8 0%, #012574 100%);
+  background: linear-gradient(180deg, #013199 0%, #002985 100%);
   padding: 2rem var(--gutter) 3rem;
   z-index: calc(var(--z-header) - 1);
   overflow-y: auto;
@@ -320,7 +320,7 @@ html.is-scrolled .site-header {
   display: flex;
   align-items: center;
   overflow: clip;
-  background: linear-gradient(135deg, #003cbe 0%, #013199 48%, #022575 100%);
+  background: linear-gradient(180deg, #0038af 0%, #0132a1 58%, #002c8f 100%);
   color: #ffffff;
 }
 
@@ -430,11 +430,22 @@ html.is-scrolled .site-header {
   }
 
   .hero__mobile-visual {
+    position: relative;
     display: block;
     border-radius: var(--radius-lg);
     overflow: clip;
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    box-shadow: 0 18px 42px rgba(1, 18, 66, 0.38);
+    background: #002e96;
+    box-shadow: 0 18px 42px rgba(1, 20, 74, 0.28);
+  }
+
+  .hero__mobile-visual::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, rgba(1, 47, 152, 0.52) 0%, transparent 16%, transparent 84%, rgba(0, 40, 138, 0.45) 100%),
+      linear-gradient(180deg, rgba(0, 50, 163, 0.5) 0%, transparent 18%, transparent 82%, rgba(0, 44, 143, 0.55) 100%);
   }
 
   .hero__mobile-img {
@@ -1394,7 +1405,7 @@ dialog.platforms-dialog::backdrop {
   display: flex;
   align-items: center;
   overflow: clip;
-  background: linear-gradient(140deg, #003cbe 0%, #012b91 55%, #011f6b 100%);
+  background: linear-gradient(180deg, #0133a4 0%, #012e96 58%, #012783 100%);
   color: #ffffff;
 }
 
@@ -1599,10 +1610,28 @@ dialog.platforms-dialog::backdrop {
     display: none;
   }
 
+  .coming-soon__stage-spacer {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: clip;
+    background: #012b91;
+    box-shadow: 0 18px 42px rgba(1, 20, 74, 0.28);
+  }
+
+  .coming-soon__stage-spacer::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, rgba(1, 47, 152, 0.52) 0%, transparent 16%, transparent 84%, rgba(0, 40, 138, 0.45) 100%),
+      linear-gradient(180deg, rgba(1, 46, 150, 0.5) 0%, transparent 18%, transparent 82%, rgba(1, 39, 131, 0.55) 100%);
+  }
+
   .coming-soon__mobile-art {
     display: block;
-    border-radius: var(--radius-lg);
-    border: 1px solid rgba(255, 255, 255, 0.16);
+    width: 100%;
+    height: auto;
   }
 
   .coming-soon__mobile-banner {
@@ -1822,7 +1851,7 @@ dialog.platforms-dialog::backdrop {
    INNER PAGES (About, Episodes, Episode Detail, Topics, Guests, Blog, Contact, 404)
    ========================================================================== */
 .page-hero {
-  background: linear-gradient(135deg, #003cbe 0%, #013096 60%, #022575 100%);
+  background: linear-gradient(180deg, #0038af 0%, #0132a1 60%, #002c8f 100%);
   color: #ffffff;
   padding: 136px 0 64px;
 }
